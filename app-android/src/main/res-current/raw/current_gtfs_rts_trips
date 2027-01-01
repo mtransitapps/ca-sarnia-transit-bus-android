@@ -1,9 +1,10 @@
-1019,0,'Confederation/Devine',1
+1019,0,'Confederation',1
 2019,0,'Devine',2
 3019,0,'Confederation Wellington',3
 4019,0,'Wellington Maxwell',4
 7019,0,'Rosedale',7
-10019,0,'South Vidal',10
+10019,0,'Downtown',10
+10029,0,'South Vidal',10
 12019,0,'Indian East',12
 14019,0,'Sherwood Heritage Pk',14
 15019,0,'Bright''s Grv',15
@@ -16,3 +17,5 @@
 902019,0,'Downtown',902
 903019,0,'Clearwater',903
 30000019,0,'Community Bus',30000
+142505029,0,'Confederation Wellington',142505
+142505019,0,'Northgate',142505
